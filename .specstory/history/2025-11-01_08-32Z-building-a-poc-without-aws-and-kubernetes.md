@@ -2103,7 +2103,7 @@ If you want, I can re-run the full check after you update those fields.
 
 _**User (2025-11-02 10:39Z)**_
 
-i dnt now the github org name. Here ismy repohttps://github.com/PseudoDarwinist/disruptionManagament 
+i dnt now the github org name. Here ismy repo https://github.com/AviCoooool/disruptionManagament 
 
 ---
 
@@ -2112,19 +2112,19 @@ _**Agent (model gpt-5, mode Agent)**_
 <think><details><summary>Thought Process</summary>
 **Responding with GitHub info**
 
-I need to respond concisely regarding the provided GitHub repo URL: https://github.com/PseudoDarwinist/disruptionManagament. The organization name is PseudoDarwinist, and the repository name is disruptionManagement—there’s a quirky capitalization there! I'll suggest what values to set for GITHUB_ORGANISATION and GITHUB_REPO_NAME, as well as PROJECT_ROOT. Also, I’ll remind the user of missing keys like SLACK_SIGNING_SECRET and TOOLS. I should propose default values and a command to update their .env.debug file without revealing any secrets!
+I need to respond concisely regarding the provided GitHub repo URL: https://github.com/AviCoooool/disruptionManagament. The organization name is AviCoooool, and the repository name is disruptionManagement—there’s a quirky capitalization there! I'll suggest what values to set for GITHUB_ORGANISATION and GITHUB_REPO_NAME, as well as PROJECT_ROOT. Also, I’ll remind the user of missing keys like SLACK_SIGNING_SECRET and TOOLS. I should propose default values and a command to update their .env.debug file without revealing any secrets!
 **Carefully proposing terminal commands**
 
-I need to be cautious not to run terminal commands unless the user specifically requests it. I’ll suggest using functions.run_terminal_cmd, but since we’re in a sandbox environment, we can only write to the workspace. Editing docs/.env.debug could unintentionally expose secrets, so I’ll avoid including any sensitive information. I can set GITHUB_ORGANISATION and GITHUB_REPO_NAME automatically, mentioning that the organization is PseudoDarwinist and the repo name is disruptionManagement. I’ll also suggest a typical PROJECT_ROOT based on the repo structure, defaulting it to the current directory for safety.
+I need to be cautious not to run terminal commands unless the user specifically requests it. I’ll suggest using functions.run_terminal_cmd, but since we’re in a sandbox environment, we can only write to the workspace. Editing docs/.env.debug could unintentionally expose secrets, so I’ll avoid including any sensitive information. I can set GITHUB_ORGANISATION and GITHUB_REPO_NAME automatically, mentioning that the organization is AviCoooool and the repo name is disruptionManagement. I’ll also suggest a typical PROJECT_ROOT based on the repo structure, defaulting it to the current directory for safety.
 **Including citations and details**
 
-I need to ensure I include citations for the web search results the user provided. The last message mentioned the repo PseudoDarwinist/disruptionManagament, so I'll cite the GitHub link: `https://github.com/PseudoDarwinist/disruptionManagament`. I’ll note that GITHUB_ORGANISATION is PseudoDarwinist and GITHUB_REPO_NAME is disruptionManagement, and provide a small code block for the .env file. Also, I’ll address earlier errors related to SLACK_SIGNING_SECRET, TOOLS, and SERVICES, offering examples for those JSON arrays. No tool calls are needed right now, so I’ll skip that part. Let's keep it concise!
+I need to ensure I include citations for the web search results the user provided. The last message mentioned the repo AviCoooool/disruptionManagament, so I'll cite the GitHub link: `https://github.com/AviCoooool/disruptionManagament`. I’ll note that GITHUB_ORGANISATION is AviCoooool and GITHUB_REPO_NAME is disruptionManagement, and provide a small code block for the .env file. Also, I’ll address earlier errors related to SLACK_SIGNING_SECRET, TOOLS, and SERVICES, offering examples for those JSON arrays. No tool calls are needed right now, so I’ll skip that part. Let's keep it concise!
 **Setting environment variables**
 
 I’ll set the environment variables as follows:
 
 ```
-GITHUB_ORGANISATION=PseudoDarwinist
+GITHUB_ORGANISATION=AviCoooool
 GITHUB_REPO_NAME=disruptionManagament
 PROJECT_ROOT=.
 ```
@@ -2142,13 +2142,13 @@ I’ll suggest the user re-run the validator command and provide the GitHub link
 ---
 
 ### Your GitHub org/owner and repo
-- GITHUB_ORGANISATION: PseudoDarwinist  
+- GITHUB_ORGANISATION: AviCoooool  
 - GITHUB_REPO_NAME: disruptionManagament  
-- Reference: [PseudoDarwinist/disruptionManagament](https://github.com/PseudoDarwinist/disruptionManagament)
+- Reference: [AviCoooool/disruptionManagament](https://github.com/AviCoooool/disruptionManagament)
 
 ### Add/update in your .env
 ```bash
-GITHUB_ORGANISATION=PseudoDarwinist
+GITHUB_ORGANISATION=AviCoooool
 GITHUB_REPO_NAME=disruptionManagament
 PROJECT_ROOT=.
 ```
@@ -2201,7 +2201,7 @@ Here’s the quickest path to run it locally (no AWS, no K8s):
 
 - 1) Ensure .env is complete
   - Required:
-    - GITHUB_ORGANISATION=PseudoDarwinist
+    - GITHUB_ORGANISATION=AviCoooool
     - GITHUB_REPO_NAME=disruptionManagament
     - PROJECT_ROOT=.
     - DEV_BEARER_TOKEN=dev-token-123
@@ -3351,7 +3351,28 @@ Compose can now delegate builds to bake for better performance.
 #54 26.81 debconf: falling back to frontend: Noninteractive
 #54 27.43 Fetched 5457 kB in 4s (1445 kB/s)
 #54 27.44 Selecting previously unselected package bash-completion.
-#54 27.44 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 5642 files and directories currently installed.)
+#54 27.44 (Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 5642 files and directories currently installed.)
 #54 27.44 Preparing to unpack .../00-bash-completion_1%3a2.16.0-7_all.deb ...
 #54 27.45 Unpacking bash-completion (1:2.16.0-7) ...
 #54 27.55 Selecting previously unselected package krb5-locales.
@@ -3455,7 +3476,28 @@ Compose can now delegate builds to bake for better performance.
 #55 26.83 debconf: falling back to frontend: Noninteractive
 #55 27.40 Fetched 5457 kB in 4s (1348 kB/s)
 #55 27.42 Selecting previously unselected package bash-completion.
-#55 27.42 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 5642 files and directories currently installed.)
+#55 27.42 (Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 5642 files and directories currently installed.)
 #55 27.42 Preparing to unpack .../00-bash-completion_1%3a2.16.0-7_all.deb ...
 #55 27.43 Unpacking bash-completion (1:2.16.0-7) ...
 #55 27.54 Selecting previously unselected package krb5-locales.
@@ -3968,7 +4010,28 @@ Compose can now delegate builds to bake for better performance.
 #67 13.71 debconf: falling back to frontend: Noninteractive
 #67 14.30 Fetched 5457 kB in 4s (1480 kB/s)
 #67 14.32 Selecting previously unselected package bash-completion.
-#67 14.32 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 5642 files and directories currently installed.)
+#67 14.32 (Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 5642 files and directories currently installed.)
 #67 14.33 Preparing to unpack .../00-bash-completion_1%3a2.16.0-7_all.deb ...
 #67 14.33 Unpacking bash-completion (1:2.16.0-7) ...
 #67 14.44 Selecting previously unselected package krb5-locales.
@@ -5221,7 +5284,7 @@ INFO:     192.168.65.1:47467 - "POST /diagnose HTTP/1.1" 200 OK
 2025-11-03 06:31:42 [[92mINFO[0m]: Initialised SSE client for http://prompt-server:3001/sse
 2025-11-03 06:31:42 [[92mINFO[0m]: Connected to http://prompt-server:3001/sse with tools: []
 2025-11-03 06:31:42 [[92mINFO[0m]: MCPClient connections established successfully.
-2025-11-03 06:31:42 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;PseudoDarwinist/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
+2025-11-03 06:31:42 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;AviCoooool/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
 2025-11-03 06:31:42 [[92mINFO[0m]: Running text through Llama Firewall
 2025-11-03 06:31:42 [[93mWARNING[0m]: Llama Firewall unavailable, continuing without it: HTTPConnectionPool(host='llama-firewall', port=8000): Max retries exceeded with url: /check (Caused by NameResolutionError("&lt;urllib3.connection.HTTPConnection object at 0xffff94aa5220&gt;: Failed to resolve 'llama-firewall' ([Errno -2] Name or service not known)"))
 2025-11-03 06:31:42 [[92mINFO[0m]: Sending request to the LLM
@@ -5657,7 +5720,7 @@ INFO:     192.168.65.1:36715 - "POST /diagnose HTTP/1.1" 200 OK
 2025-11-03 06:33:35 [[92mINFO[0m]: Initialised SSE client for http://prompt-server:3001/sse
 2025-11-03 06:33:35 [[92mINFO[0m]: Connected to http://prompt-server:3001/sse with tools: []
 2025-11-03 06:33:35 [[92mINFO[0m]: MCPClient connections established successfully.
-2025-11-03 06:33:35 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;PseudoDarwinist/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
+2025-11-03 06:33:35 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;AviCoooool/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
 2025-11-03 06:33:35 [[92mINFO[0m]: Running text through Llama Firewall
 2025-11-03 06:33:35 [[93mWARNING[0m]: Llama Firewall unavailable, continuing without it: HTTPConnectionPool(host='llama-firewall', port=8000): Max retries exceeded with url: /check (Caused by NameResolutionError("&lt;urllib3.connection.HTTPConnection object at 0xffff9496d790&gt;: Failed to resolve 'llama-firewall' ([Errno -2] Name or service not known)"))
 2025-11-03 06:33:35 [[92mINFO[0m]: Sending request to the LLM
@@ -5866,7 +5929,7 @@ INFO:     192.168.65.1:36715 - "POST /diagnose HTTP/1.1" 200 OK
 2025-11-03 06:33:35 [[92mINFO[0m]: Initialised SSE client for http://prompt-server:3001/sse
 2025-11-03 06:33:35 [[92mINFO[0m]: Connected to http://prompt-server:3001/sse with tools: []
 2025-11-03 06:33:35 [[92mINFO[0m]: MCPClient connections established successfully.
-2025-11-03 06:33:35 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;PseudoDarwinist/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
+2025-11-03 06:33:35 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;AviCoooool/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
 2025-11-03 06:33:35 [[92mINFO[0m]: Running text through Llama Firewall
 2025-11-03 06:33:35 [[93mWARNING[0m]: Llama Firewall unavailable, continuing without it: HTTPConnectionPool(host='llama-firewall', port=8000): Max retries exceeded with url: /check (Caused by NameResolutionError("&lt;urllib3.connection.HTTPConnection object at 0xffff9496d790&gt;: Failed to resolve 'llama-firewall' ([Errno -2] Name or service not known)"))
 2025-11-03 06:33:35 [[92mINFO[0m]: Sending request to the LLM
@@ -5899,7 +5962,7 @@ INFO:     192.168.65.1:44451 - "POST /diagnose HTTP/1.1" 200 OK
 2025-11-03 07:24:49 [[92mINFO[0m]: Initialised SSE client for http://prompt-server:3001/sse
 2025-11-03 07:24:49 [[92mINFO[0m]: Connected to http://prompt-server:3001/sse with tools: []
 2025-11-03 07:24:49 [[92mINFO[0m]: MCPClient connections established successfully.
-2025-11-03 07:24:49 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;PseudoDarwinist/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
+2025-11-03 07:24:49 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;AviCoooool/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
 2025-11-03 07:24:49 [[92mINFO[0m]: Running text through Llama Firewall
 2025-11-03 07:24:49 [[93mWARNING[0m]: Llama Firewall unavailable, continuing without it: HTTPConnectionPool(host='llama-firewall', port=8000): Max retries exceeded with url: /check (Caused by NameResolutionError("&lt;urllib3.connection.HTTPConnection object at 0xffff94a606b0&gt;: Failed to resolve 'llama-firewall' ([Errno -2] Name or service not known)"))
 2025-11-03 07:24:49 [[92mINFO[0m]: Sending request to the LLM
@@ -6252,7 +6315,7 @@ INFO:     192.168.65.1:37877 - "POST /diagnose HTTP/1.1" 200 OK
 2025-11-03 07:25:46 [[92mINFO[0m]: Initialised SSE client for http://prompt-server:3001/sse
 2025-11-03 07:25:46 [[92mINFO[0m]: Connected to http://prompt-server:3001/sse with tools: []
 2025-11-03 07:25:46 [[92mINFO[0m]: MCPClient connections established successfully.
-2025-11-03 07:25:46 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;PseudoDarwinist/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
+2025-11-03 07:25:46 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;AviCoooool/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
 2025-11-03 07:25:46 [[92mINFO[0m]: Running text through Llama Firewall
 2025-11-03 07:25:46 [[93mWARNING[0m]: Llama Firewall unavailable, continuing without it: HTTPConnectionPool(host='llama-firewall', port=8000): Max retries exceeded with url: /check (Caused by NameResolutionError("&lt;urllib3.connection.HTTPConnection object at 0xffff94c39af0&gt;: Failed to resolve 'llama-firewall' ([Errno -2] Name or service not known)"))
 2025-11-03 07:25:46 [[92mINFO[0m]: Sending request to the LLM
@@ -6260,8 +6323,8 @@ INFO:     192.168.65.1:37877 - "POST /diagnose HTTP/1.1" 200 OK
 2025-11-03 07:25:51 [[92mINFO[0m]: LLM requested to use tool: get_file_contents
 2025-11-03 07:25:51 [[92mINFO[0m]: Running text through Llama Firewall
 2025-11-03 07:25:51 [[93mWARNING[0m]: Llama Firewall unavailable, continuing without it: HTTPConnectionPool(host='llama-firewall', port=8000): Max retries exceeded with url: /check (Caused by NameResolutionError("&lt;urllib3.connection.HTTPConnection object at 0xffff94c67890&gt;: Failed to resolve 'llama-firewall' ([Errno -2] Name or service not known)"))
-2025-11-03 07:25:51 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'PseudoDarwinist', 'repo': 'disruptionManagament', 'path': 'sas-core/salesforce_integration.py'}
-2025-11-03 07:25:52 [[92mINFO[0m]: Tool 'get_file_contents' failed with error: Not Found: Resource not found: Not Found. Tool args were: {'owner': 'PseudoDarwinist', 'repo': 'disruptionManagament', 'path': 'sas-core/salesforce_integration.py'}. Check the arguments and try again fixing the error.
+2025-11-03 07:25:51 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'AviCoooool', 'repo': 'disruptionManagament', 'path': 'sas-core/salesforce_integration.py'}
+2025-11-03 07:25:52 [[92mINFO[0m]: Tool 'get_file_contents' failed with error: Not Found: Resource not found: Not Found. Tool args were: {'owner': 'AviCoooool', 'repo': 'disruptionManagament', 'path': 'sas-core/salesforce_integration.py'}. Check the arguments and try again fixing the error.
 2025-11-03 07:25:52 [[92mINFO[0m]: Sending request to the LLM
 
 ```
@@ -6273,7 +6336,7 @@ INFO:     192.168.65.1:37877 - "POST /diagnose HTTP/1.1" 200 OK
 - Switched the LLM back to Gemini and restarted llm-server with MODEL=gemini-2.0-flash. The pipeline is now running with Gemini.
 
 What happened
-- Health OK; diagnosis for salesforce executed. The LLM called GitHub tool get_file_contents for path sas-core/salesforce_integration.py in PseudoDarwinist/disruptionManagament and got Not Found, then continued the loop.
+- Health OK; diagnosis for salesforce executed. The LLM called GitHub tool get_file_contents for path sas-core/salesforce_integration.py in AviCoooool/disruptionManagament and got Not Found, then continued the loop.
 - This confirms Gemini is active and driving tool use; previous 429 and model ID issues are resolved by using gemini-2.0-flash.
 
 If you want me to finish the run to a Slack summary:
@@ -6309,7 +6372,7 @@ MAX_TOKENS=512
 
 # GitHub
 GITHUB_PERSONAL_ACCESS_TOKEN=YOUR_PAT
-GITHUB_ORGANISATION=PseudoDarwinist
+GITHUB_ORGANISATION=AviCoooool
 GITHUB_REPO_NAME=disruptionManagament
 PROJECT_ROOT=sas-core
 
@@ -8597,7 +8660,7 @@ docker compose -f compose.local.yaml logs -f orchestrator
 
 3. **What happens**:
    - LLM receives the alert context
-   - Searches your GitHub repo (`PseudoDarwinist/disruptionManagament`) for relevant code
+   - Searches your GitHub repo (`AviCoooool/disruptionManagament`) for relevant code
    - Creates a GitHub issue with diagnosis + proposed fix
    - Posts a summary to your Slack channel
 
@@ -9134,7 +9197,7 @@ INFO:     192.168.65.1:49387 - "POST /alerts HTTP/1.1" 200 OK
 2025-11-28 02:37:25 [[92mINFO[0m]: Initialised SSE client for http://prompt-server:3001/sse
 2025-11-28 02:37:25 [[92mINFO[0m]: Connected to http://prompt-server:3001/sse with tools: []
 2025-11-28 02:37:25 [[92mINFO[0m]: MCPClient connections established successfully.
-2025-11-28 02:37:25 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;PseudoDarwinist/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
+2025-11-28 02:37:25 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;AviCoooool/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
 2025-11-28 02:37:25 [[93mWARNING[0m]: RAG query failed: Models.embed_content() got an unexpected keyword argument 'content'
 2025-11-28 02:37:25 [[92mINFO[0m]: Sending request to the LLM
 2025-11-28 02:37:31 [[92mINFO[0m]: LLM request took 6.47 seconds
@@ -9486,7 +9549,7 @@ INFO:     192.168.65.1:27602 - "POST /alerts HTTP/1.1" 200 OK
 2025-11-28 02:38:53 [[92mINFO[0m]: Initialised SSE client for http://prompt-server:3001/sse
 2025-11-28 02:38:53 [[92mINFO[0m]: Connected to http://prompt-server:3001/sse with tools: []
 2025-11-28 02:38:53 [[92mINFO[0m]: MCPClient connections established successfully.
-2025-11-28 02:38:53 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;PseudoDarwinist/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
+2025-11-28 02:38:53 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;AviCoooool/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
 2025-11-28 02:38:53 [[93mWARNING[0m]: RAG query failed: Models.embed_content() got an unexpected keyword argument 'content'
 2025-11-28 02:38:53 [[92mINFO[0m]: Sending request to the LLM
 2025-11-28 02:38:57 [[92mINFO[0m]: LLM request took 4.01 seconds
@@ -9602,7 +9665,7 @@ INFO:     192.168.65.1:27602 - "POST /alerts HTTP/1.1" 200 OK
 2025-11-28 02:38:53 [[92mINFO[0m]: Initialised SSE client for http://prompt-server:3001/sse
 2025-11-28 02:38:53 [[92mINFO[0m]: Connected to http://prompt-server:3001/sse with tools: []
 2025-11-28 02:38:53 [[92mINFO[0m]: MCPClient connections established successfully.
-2025-11-28 02:38:53 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;PseudoDarwinist/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
+2025-11-28 02:38:53 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;AviCoooool/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
 2025-11-28 02:38:53 [[93mWARNING[0m]: RAG query failed: Models.embed_content() got an unexpected keyword argument 'content'
 2025-11-28 02:38:53 [[92mINFO[0m]: Sending request to the LLM
 2025-11-28 02:38:57 [[92mINFO[0m]: LLM request took 4.01 seconds
@@ -10193,7 +10256,7 @@ docker compose -f /Users/chetansingh/Documents/Hackathon/sre-agent/compose.local
 2025-11-28 02:42:26 [[92mINFO[0m]: Initialised SSE client for http://prompt-server:3001/sse
 2025-11-28 02:42:26 [[92mINFO[0m]: Connected to http://prompt-server:3001/sse with tools: []
 2025-11-28 02:42:26 [[92mINFO[0m]: MCPClient connections established successfully.
-2025-11-28 02:42:26 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;PseudoDarwinist/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
+2025-11-28 02:42:26 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;AviCoooool/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
 2025-11-28 02:42:26 [[93mWARNING[0m]: RAG query failed: Models.embed_content() got an unexpected keyword argument 'content'
 2025-11-28 02:42:26 [[92mINFO[0m]: Sending request to the LLM
 2025-11-28 02:42:30 [[92mINFO[0m]: LLM request took 4.14 seconds
@@ -10307,15 +10370,15 @@ sleep 60 && docker compose -f /Users/chetansingh/Documents/Hackathon/sre-agent/c
 2025-11-28 02:45:27 [[92mINFO[0m]: Connected to http://slack:3001/sse with tools: ['slack_list_channels', 'slack_post_message', 'slack_reply_to_thread', 'slack_add_reaction', 'slack_get_channel_history', 'slack_get_thread_replies', 'slack_get_users', 'slack_get_user_profile']
 2025-11-28 02:45:27 [[92mINFO[0m]: Connected to http://github:3001/sse with tools: ['create_or_update_file', 'search_repositories', 'create_repository', 'get_file_contents', 'push_files', 'create_issue', 'create_pull_request', 'fork_repository', 'create_branch', 'list_commits', 'list_issues', 'update_issue', 'add_issue_comment', 'search_code', 'search_issues', 'search_users', 'get_issue', 'get_pull_request', 'list_pull_requests', 'create_pull_request_review', 'merge_pull_request', 'get_pull_request_files', 'get_pull_request_status', 'update_pull_request_branch', 'get_pull_request_comments', 'get_pull_request_reviews']
 2025-11-28 02:45:30 [[92mINFO[0m]: LLM requested to use tool: get_file_contents
-2025-11-28 02:45:30 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'PseudoDarwinist', 'repo': 'disruptionManagament', 'path': 'sas-core/handlers/ticketHandler.js'}
+2025-11-28 02:45:30 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'AviCoooool', 'repo': 'disruptionManagament', 'path': 'sas-core/handlers/ticketHandler.js'}
 2025-11-28 02:45:35 [[92mINFO[0m]: LLM requested to use tool: get_file_contents
-2025-11-28 02:45:35 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'PseudoDarwinist', 'path': 'sas-core', 'repo': 'disruptionManagament'}
+2025-11-28 02:45:35 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'AviCoooool', 'path': 'sas-core', 'repo': 'disruptionManagament'}
 2025-11-28 02:45:36 [[92mINFO[0m]: Tool get_file_contents call took 0.47 seconds
 2025-11-28 02:45:40 [[92mINFO[0m]: LLM requested to use tool: get_file_contents
-2025-11-28 02:45:40 [[92mINFO[0m]: Calling tool get_file_contents with args: {'repo': 'disruptionManagament', 'owner': 'PseudoDarwinist', 'branch': 'irr/develop', 'path': 'sas-core/handlers/ticketHandler.js'}
-2025-11-28 02:45:47 [[92mINFO[0m]: Diagnosis result for salesforce: [Calling tool get_file_contents with args {'owner': 'PseudoDarwinist', 'repo': 'disruptionManagament', 'path': 'sas-core/handlers/ticketHandler.js'}]
-[Calling tool get_file_contents with args {'owner': 'PseudoDarwinist', 'path': 'sas-core', 'repo': 'disruptionManagament'}]
-[Calling tool get_file_contents with args {'repo': 'disruptionManagament', 'owner': 'PseudoDarwinist', 'branch': 'irr/develop', 'path': 'sas-core/handlers/ticketHandler.js'}]
+2025-11-28 02:45:40 [[92mINFO[0m]: Calling tool get_file_contents with args: {'repo': 'disruptionManagament', 'owner': 'AviCoooool', 'branch': 'irr/develop', 'path': 'sas-core/handlers/ticketHandler.js'}
+2025-11-28 02:45:47 [[92mINFO[0m]: Diagnosis result for salesforce: [Calling tool get_file_contents with args {'owner': 'AviCoooool', 'repo': 'disruptionManagament', 'path': 'sas-core/handlers/ticketHandler.js'}]
+[Calling tool get_file_contents with args {'owner': 'AviCoooool', 'path': 'sas-core', 'repo': 'disruptionManagament'}]
+[Calling tool get_file_contents with args {'repo': 'disruptionManagament', 'owner': 'AviCoooool', 'branch': 'irr/develop', 'path': 'sas-core/handlers/ticketHandler.js'}]
 
 ```
 </details>
@@ -10342,7 +10405,7 @@ docker compose -f /Users/chetansingh/Documents/Hackathon/sre-agent/compose.local
 2025-11-28 02:45:27 [[92mINFO[0m]: Connected to http://slack:3001/sse with tools: ['slack_list_channels', 'slack_post_message', 'slack_reply_to_thread', 'slack_add_reaction', 'slack_get_channel_history', 'slack_get_thread_replies', 'slack_get_users', 'slack_get_user_profile']
 2025-11-28 02:45:27 [[92mINFO[0m]: Connected to http://github:3001/sse with tools: ['create_or_update_file', 'search_repositories', 'create_repository', 'get_file_contents', 'push_files', 'create_issue', 'create_pull_request', 'fork_repository', 'create_branch', 'list_commits', 'list_issues', 'update_issue', 'add_issue_comment', 'search_code', 'search_issues', 'search_users', 'get_issue', 'get_pull_request', 'list_pull_requests', 'create_pull_request_review', 'merge_pull_request', 'get_pull_request_files', 'get_pull_request_status', 'update_pull_request_branch', 'get_pull_request_comments', 'get_pull_request_reviews']
 2025-11-28 02:45:47 [[92mINFO[0m]: Query processed successfully
-2025-11-28 02:45:47 [[92mINFO[0m]: Diagnosis result for salesforce: [Calling tool get_file_contents with args {'owner': 'PseudoDarwinist', 'repo': 'disruptionManagament', 'path': 'sas-core/handlers/ticketHandler.js'}]
+2025-11-28 02:45:47 [[92mINFO[0m]: Diagnosis result for salesforce: [Calling tool get_file_contents with args {'owner': 'AviCoooool', 'repo': 'disruptionManagament', 'path': 'sas-core/handlers/ticketHandler.js'}]
 
 ```
 </details>
@@ -10385,32 +10448,32 @@ INFO:     192.168.65.1:36109 - "POST /alerts HTTP/1.1" 200 OK
 2025-11-28 02:45:27 [[92mINFO[0m]: Initialised SSE client for http://prompt-server:3001/sse
 2025-11-28 02:45:27 [[92mINFO[0m]: Connected to http://prompt-server:3001/sse with tools: []
 2025-11-28 02:45:27 [[92mINFO[0m]: MCPClient connections established successfully.
-2025-11-28 02:45:27 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;PseudoDarwinist/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
+2025-11-28 02:45:27 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;AviCoooool/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
 2025-11-28 02:45:27 [[93mWARNING[0m]: RAG query failed: Models.embed_content() got an unexpected keyword argument 'content'
 2025-11-28 02:45:27 [[92mINFO[0m]: Sending request to the LLM
 2025-11-28 02:45:30 [[92mINFO[0m]: LLM request took 2.90 seconds
 2025-11-28 02:45:30 [[92mINFO[0m]: LLM requested to use tool: get_file_contents
-2025-11-28 02:45:30 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'PseudoDarwinist', 'repo': 'disruptionManagament', 'path': 'sas-core/handlers/ticketHandler.js'}
-2025-11-28 02:45:30 [[92mINFO[0m]: Tool 'get_file_contents' failed with error: Not Found: Resource not found: Not Found. Tool args were: {'owner': 'PseudoDarwinist', 'repo': 'disruptionManagament', 'path': 'sas-core/handlers/ticketHandler.js'}. Check the arguments and try again fixing the error.
+2025-11-28 02:45:30 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'AviCoooool', 'repo': 'disruptionManagament', 'path': 'sas-core/handlers/ticketHandler.js'}
+2025-11-28 02:45:30 [[92mINFO[0m]: Tool 'get_file_contents' failed with error: Not Found: Resource not found: Not Found. Tool args were: {'owner': 'AviCoooool', 'repo': 'disruptionManagament', 'path': 'sas-core/handlers/ticketHandler.js'}. Check the arguments and try again fixing the error.
 2025-11-28 02:45:30 [[92mINFO[0m]: Sending request to the LLM
 2025-11-28 02:45:35 [[92mINFO[0m]: LLM request took 4.91 seconds
 2025-11-28 02:45:35 [[92mINFO[0m]: LLM requested to use tool: get_file_contents
-2025-11-28 02:45:35 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'PseudoDarwinist', 'path': 'sas-core', 'repo': 'disruptionManagament'}
+2025-11-28 02:45:35 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'AviCoooool', 'path': 'sas-core', 'repo': 'disruptionManagament'}
 2025-11-28 02:45:36 [[92mINFO[0m]: Tool get_file_contents call took 0.47 seconds
 2025-11-28 02:45:36 [[92mINFO[0m]: Sending request to the LLM
 2025-11-28 02:45:40 [[92mINFO[0m]: LLM request took 4.54 seconds
 2025-11-28 02:45:40 [[92mINFO[0m]: LLM requested to use tool: get_file_contents
-2025-11-28 02:45:40 [[92mINFO[0m]: Calling tool get_file_contents with args: {'repo': 'disruptionManagament', 'owner': 'PseudoDarwinist', 'branch': 'irr/develop', 'path': 'sas-core/handlers/ticketHandler.js'}
-2025-11-28 02:45:41 [[92mINFO[0m]: Tool 'get_file_contents' failed with error: Not Found: Resource not found: Not Found. Tool args were: {'repo': 'disruptionManagament', 'owner': 'PseudoDarwinist', 'branch': 'irr/develop', 'path': 'sas-core/handlers/ticketHandler.js'}. Check the arguments and try again fixing the error.
+2025-11-28 02:45:40 [[92mINFO[0m]: Calling tool get_file_contents with args: {'repo': 'disruptionManagament', 'owner': 'AviCoooool', 'branch': 'irr/develop', 'path': 'sas-core/handlers/ticketHandler.js'}
+2025-11-28 02:45:41 [[92mINFO[0m]: Tool 'get_file_contents' failed with error: Not Found: Resource not found: Not Found. Tool args were: {'repo': 'disruptionManagament', 'owner': 'AviCoooool', 'branch': 'irr/develop', 'path': 'sas-core/handlers/ticketHandler.js'}. Check the arguments and try again fixing the error.
 2025-11-28 02:45:41 [[92mINFO[0m]: Sending request to the LLM
 2025-11-28 02:45:47 [[92mINFO[0m]: LLM request took 5.73 seconds
 2025-11-28 02:45:47 [[92mINFO[0m]: Total process_query execution took 19.67 seconds
 2025-11-28 02:45:47 [[92mINFO[0m]: Query processing completed
 2025-11-28 02:45:47 [[92mINFO[0m]: Token usage - Input: 5925, Output: 126, Cache Creation: 0, Cache Read: 1537, Total: 6051
 2025-11-28 02:45:47 [[92mINFO[0m]: Query processed successfully
-2025-11-28 02:45:47 [[92mINFO[0m]: Diagnosis result for salesforce: [Calling tool get_file_contents with args {'owner': 'PseudoDarwinist', 'repo': 'disruptionManagament', 'path': 'sas-core/handlers/ticketHandler.js'}]
-[Calling tool get_file_contents with args {'owner': 'PseudoDarwinist', 'path': 'sas-core', 'repo': 'disruptionManagament'}]
-[Calling tool get_file_contents with args {'repo': 'disruptionManagament', 'owner': 'PseudoDarwinist', 'branch': 'irr/develop', 'path': 'sas-core/handlers/ticketHandler.js'}]
+2025-11-28 02:45:47 [[92mINFO[0m]: Diagnosis result for salesforce: [Calling tool get_file_contents with args {'owner': 'AviCoooool', 'repo': 'disruptionManagament', 'path': 'sas-core/handlers/ticketHandler.js'}]
+[Calling tool get_file_contents with args {'owner': 'AviCoooool', 'path': 'sas-core', 'repo': 'disruptionManagament'}]
+[Calling tool get_file_contents with args {'repo': 'disruptionManagament', 'owner': 'AviCoooool', 'branch': 'irr/develop', 'path': 'sas-core/handlers/ticketHandler.js'}]
 2025-11-28 02:45:47 [[93mWARNING[0m]: Failed to upsert RAG summary: name 'start_time' is not defined
 
 ```
@@ -10444,10 +10507,10 @@ Let me check what files actually exist in your repo's `sas-core` folder:
 ---
 
 <tool-use data-tool-type="shell" data-tool-name="run_terminal_cmd">
-<details><summary>Tool use: **run_terminal_cmd** • Run command: curl -s "https://api.github.com/repos/PseudoDarwinist/disruptionManagament/contents/sas-core" | head -50</summary>
+<details><summary>Tool use: **run_terminal_cmd** • Run command: curl -s "https://api.github.com/repos/AviCoooool/disruptionManagament/contents/sas-core" | head -50</summary>
 
 ```bash
-curl -s "https://api.github.com/repos/PseudoDarwinist/disruptionManagament/contents/sas-core" | head -50
+curl -s "https://api.github.com/repos/AviCoooool/disruptionManagament/contents/sas-core" | head -50
 ```
 
 ```
@@ -10457,15 +10520,15 @@ curl -s "https://api.github.com/repos/PseudoDarwinist/disruptionManagament/conte
     "path": "sas-core/destructiveChangesPost.xml",
     "sha": "3260052e28017b64009bc9278e49e22fe815e497",
     "size": 1470,
-    "url": "https://api.github.com/repos/PseudoDarwinist/disruptionManagament/contents/sas-core/destructiveChangesPost.xml?ref=irr/develop",
-    "html_url": "https://github.com/PseudoDarwinist/disruptionManagament/blob/irr/develop/sas-core/destructiveChangesPost.xml",
-    "git_url": "https://api.github.com/repos/PseudoDarwinist/disruptionManagament/git/blobs/3260052e28017b64009bc9278e49e22fe815e497",
-    "download_url": "https://raw.githubusercontent.com/PseudoDarwinist/disruptionManagament/irr/develop/sas-core/destructiveChangesPost.xml",
+    "url": "https://api.github.com/repos/AviCoooool/disruptionManagament/contents/sas-core/destructiveChangesPost.xml?ref=irr/develop",
+    "html_url": "https://github.com/AviCoooool/disruptionManagament/blob/irr/develop/sas-core/destructiveChangesPost.xml",
+    "git_url": "https://api.github.com/repos/AviCoooool/disruptionManagament/git/blobs/3260052e28017b64009bc9278e49e22fe815e497",
+    "download_url": "https://raw.githubusercontent.com/AviCoooool/disruptionManagament/irr/develop/sas-core/destructiveChangesPost.xml",
     "type": "file",
     "_links": {
-      "self": "https://api.github.com/repos/PseudoDarwinist/disruptionManagament/contents/sas-core/destructiveChangesPost.xml?ref=irr/develop",
-      "git": "https://api.github.com/repos/PseudoDarwinist/disruptionManagament/git/blobs/3260052e28017b64009bc9278e49e22fe815e497",
-      "html": "https://github.com/PseudoDarwinist/disruptionManagament/blob/irr/develop/sas-core/destructiveChangesPost.xml"
+      "self": "https://api.github.com/repos/AviCoooool/disruptionManagament/contents/sas-core/destructiveChangesPost.xml?ref=irr/develop",
+      "git": "https://api.github.com/repos/AviCoooool/disruptionManagament/git/blobs/3260052e28017b64009bc9278e49e22fe815e497",
+      "html": "https://github.com/AviCoooool/disruptionManagament/blob/irr/develop/sas-core/destructiveChangesPost.xml"
     }
   },
   {
@@ -10473,15 +10536,15 @@ curl -s "https://api.github.com/repos/PseudoDarwinist/disruptionManagament/conte
     "path": "sas-core/destructiveChangesPre.xml",
     "sha": "395e27e08d1887729972d8e4795ef777dbe67b63",
     "size": 580,
-    "url": "https://api.github.com/repos/PseudoDarwinist/disruptionManagament/contents/sas-core/destructiveChangesPre.xml?ref=irr/develop",
-    "html_url": "https://github.com/PseudoDarwinist/disruptionManagament/blob/irr/develop/sas-core/destructiveChangesPre.xml",
-    "git_url": "https://api.github.com/repos/PseudoDarwinist/disruptionManagament/git/blobs/395e27e08d1887729972d8e4795ef777dbe67b63",
-    "download_url": "https://raw.githubusercontent.com/PseudoDarwinist/disruptionManagament/irr/develop/sas-core/destructiveChangesPre.xml",
+    "url": "https://api.github.com/repos/AviCoooool/disruptionManagament/contents/sas-core/destructiveChangesPre.xml?ref=irr/develop",
+    "html_url": "https://github.com/AviCoooool/disruptionManagament/blob/irr/develop/sas-core/destructiveChangesPre.xml",
+    "git_url": "https://api.github.com/repos/AviCoooool/disruptionManagament/git/blobs/395e27e08d1887729972d8e4795ef777dbe67b63",
+    "download_url": "https://raw.githubusercontent.com/AviCoooool/disruptionManagament/irr/develop/sas-core/destructiveChangesPre.xml",
     "type": "file",
     "_links": {
-      "self": "https://api.github.com/repos/PseudoDarwinist/disruptionManagament/contents/sas-core/destructiveChangesPre.xml?ref=irr/develop",
-      "git": "https://api.github.com/repos/PseudoDarwinist/disruptionManagament/git/blobs/395e27e08d1887729972d8e4795ef777dbe67b63",
-      "html": "https://github.com/PseudoDarwinist/disruptionManagament/blob/irr/develop/sas-core/destructiveChangesPre.xml"
+      "self": "https://api.github.com/repos/AviCoooool/disruptionManagament/contents/sas-core/destructiveChangesPre.xml?ref=irr/develop",
+      "git": "https://api.github.com/repos/AviCoooool/disruptionManagament/git/blobs/395e27e08d1887729972d8e4795ef777dbe67b63",
+      "html": "https://github.com/AviCoooool/disruptionManagament/blob/irr/develop/sas-core/destructiveChangesPre.xml"
     }
   },
   {
@@ -10489,15 +10552,15 @@ curl -s "https://api.github.com/repos/PseudoDarwinist/disruptionManagament/conte
     "path": "sas-core/emails",
     "sha": "61cb71a0a05f1283bd685e0ee29e0c4aef4d654b",
     "size": 0,
-    "url": "https://api.github.com/repos/PseudoDarwinist/disruptionManagament/contents/sas-core/emails?ref=irr/develop",
-    "html_url": "https://github.com/PseudoDarwinist/disruptionManagament/tree/irr/develop/sas-core/emails",
-    "git_url": "https://api.github.com/repos/PseudoDarwinist/disruptionManagament/git/trees/61cb71a0a05f1283bd685e0ee29e0c4aef4d654b",
+    "url": "https://api.github.com/repos/AviCoooool/disruptionManagament/contents/sas-core/emails?ref=irr/develop",
+    "html_url": "https://github.com/AviCoooool/disruptionManagament/tree/irr/develop/sas-core/emails",
+    "git_url": "https://api.github.com/repos/AviCoooool/disruptionManagament/git/trees/61cb71a0a05f1283bd685e0ee29e0c4aef4d654b",
     "download_url": null,
     "type": "dir",
     "_links": {
-      "self": "https://api.github.com/repos/PseudoDarwinist/disruptionManagament/contents/sas-core/emails?ref=irr/develop",
-      "git": "https://api.github.com/repos/PseudoDarwinist/disruptionManagament/git/trees/61cb71a0a05f1283bd685e0ee29e0c4aef4d654b",
-      "html": "https://github.com/PseudoDarwinist/disruptionManagament/tree/irr/develop/sas-core/emails"
+      "self": "https://api.github.com/repos/AviCoooool/disruptionManagament/contents/sas-core/emails?ref=irr/develop",
+      "git": "https://api.github.com/repos/AviCoooool/disruptionManagament/git/trees/61cb71a0a05f1283bd685e0ee29e0c4aef4d654b",
+      "html": "https://github.com/AviCoooool/disruptionManagament/tree/irr/develop/sas-core/emails"
     }
   },
   {
@@ -10513,10 +10576,10 @@ Your repo has different files. Let me find an actual Apex class to use:
 ---
 
 <tool-use data-tool-type="shell" data-tool-name="run_terminal_cmd">
-<details><summary>Tool use: **run_terminal_cmd** • Run command: curl -s "https://api.github.com/repos/PseudoDarwinist/disruptionManagament/contents/sas-core/main/default/classes" 2>/dev/null | grep '"name"' | head -10</summary>
+<details><summary>Tool use: **run_terminal_cmd** • Run command: curl -s "https://api.github.com/repos/AviCoooool/disruptionManagament/contents/sas-core/main/default/classes" 2>/dev/null | grep '"name"' | head -10</summary>
 
 ```bash
-curl -s "https://api.github.com/repos/PseudoDarwinist/disruptionManagament/contents/sas-core/main/default/classes" 2>/dev/null | grep '"name"' | head -10
+curl -s "https://api.github.com/repos/AviCoooool/disruptionManagament/contents/sas-core/main/default/classes" 2>/dev/null | grep '"name"' | head -10
 ```
 
 ```
@@ -10586,16 +10649,16 @@ sleep 90 && docker compose -f /Users/chetansingh/Documents/Hackathon/sre-agent/c
 ```
 2025-11-28 02:48:07 [[92mINFO[0m]: Connected to http://slack:3001/sse with tools: ['slack_list_channels', 'slack_post_message', 'slack_reply_to_thread', 'slack_add_reaction', 'slack_get_channel_history', 'slack_get_thread_replies', 'slack_get_users', 'slack_get_user_profile']
 2025-11-28 02:48:08 [[92mINFO[0m]: Connected to http://github:3001/sse with tools: ['create_or_update_file', 'search_repositories', 'create_repository', 'get_file_contents', 'push_files', 'create_issue', 'create_pull_request', 'fork_repository', 'create_branch', 'list_commits', 'list_issues', 'update_issue', 'add_issue_comment', 'search_code', 'search_issues', 'search_users', 'get_issue', 'get_pull_request', 'list_pull_requests', 'create_pull_request_review', 'merge_pull_request', 'get_pull_request_files', 'get_pull_request_status', 'update_pull_request_branch', 'get_pull_request_comments', 'get_pull_request_reviews']
-2025-11-28 02:48:12 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'PseudoDarwinist', 'repo': 'disruptionManagament', 'path': 'sas-core/APIM_AuthConnector.cls'}
-2025-11-28 02:48:33 [[92mINFO[0m]: Calling tool get_file_contents with args: {'repo': 'disruptionManagament', 'owner': 'PseudoDarwinist', 'path': 'sas-core'}
-2025-11-28 02:48:35 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'PseudoDarwinist', 'repo': 'disruptionManagament', 'path': 'sas-core/main'}
-2025-11-28 02:48:37 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'PseudoDarwinist', 'path': 'sas-core/main/default', 'repo': 'disruptionManagament'}
-2025-11-28 02:48:40 [[92mINFO[0m]: Calling tool get_file_contents with args: {'repo': 'disruptionManagament', 'owner': 'PseudoDarwinist', 'path': 'sas-core/main/default/classes/APIM_AuthConnector.cls'}
-2025-11-28 02:48:59 [[92mINFO[0m]: Diagnosis result for salesforce: [Calling tool get_file_contents with args {'owner': 'PseudoDarwinist', 'repo': 'disruptionManagament', 'path': 'sas-core/APIM_AuthConnector.cls'}]
-[Calling tool get_file_contents with args {'repo': 'disruptionManagament', 'owner': 'PseudoDarwinist', 'path': 'sas-core'}]
-[Calling tool get_file_contents with args {'owner': 'PseudoDarwinist', 'repo': 'disruptionManagament', 'path': 'sas-core/main'}]
-[Calling tool get_file_contents with args {'owner': 'PseudoDarwinist', 'path': 'sas-core/main/default', 'repo': 'disruptionManagament'}]
-[Calling tool get_file_contents with args {'repo': 'disruptionManagament', 'owner': 'PseudoDarwinist', 'path': 'sas-core/main/default/classes/APIM_AuthConnector.cls'}]
+2025-11-28 02:48:12 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'AviCoooool', 'repo': 'disruptionManagament', 'path': 'sas-core/APIM_AuthConnector.cls'}
+2025-11-28 02:48:33 [[92mINFO[0m]: Calling tool get_file_contents with args: {'repo': 'disruptionManagament', 'owner': 'AviCoooool', 'path': 'sas-core'}
+2025-11-28 02:48:35 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'AviCoooool', 'repo': 'disruptionManagament', 'path': 'sas-core/main'}
+2025-11-28 02:48:37 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'AviCoooool', 'path': 'sas-core/main/default', 'repo': 'disruptionManagament'}
+2025-11-28 02:48:40 [[92mINFO[0m]: Calling tool get_file_contents with args: {'repo': 'disruptionManagament', 'owner': 'AviCoooool', 'path': 'sas-core/main/default/classes/APIM_AuthConnector.cls'}
+2025-11-28 02:48:59 [[92mINFO[0m]: Diagnosis result for salesforce: [Calling tool get_file_contents with args {'owner': 'AviCoooool', 'repo': 'disruptionManagament', 'path': 'sas-core/APIM_AuthConnector.cls'}]
+[Calling tool get_file_contents with args {'repo': 'disruptionManagament', 'owner': 'AviCoooool', 'path': 'sas-core'}]
+[Calling tool get_file_contents with args {'owner': 'AviCoooool', 'repo': 'disruptionManagament', 'path': 'sas-core/main'}]
+[Calling tool get_file_contents with args {'owner': 'AviCoooool', 'path': 'sas-core/main/default', 'repo': 'disruptionManagament'}]
+[Calling tool get_file_contents with args {'repo': 'disruptionManagament', 'owner': 'AviCoooool', 'path': 'sas-core/main/default/classes/APIM_AuthConnector.cls'}]
 
 ```
 </details>
@@ -10626,13 +10689,13 @@ docker compose -f /Users/chetansingh/Documents/Hackathon/sre-agent/compose.local
 2025-11-28 02:48:08 [[92mINFO[0m]: Initialised SSE client for http://prompt-server:3001/sse
 2025-11-28 02:48:08 [[92mINFO[0m]: Connected to http://prompt-server:3001/sse with tools: []
 2025-11-28 02:48:08 [[92mINFO[0m]: MCPClient connections established successfully.
-2025-11-28 02:48:08 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;PseudoDarwinist/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
+2025-11-28 02:48:08 [[92mINFO[0m]: Processing query: content=[TextBlock(text='There is a suspected issue with the &#96;salesforce&#96; service. Using the\navailable tools, do the following once:\n\n1) Retrieve the most recent 1000 operational signals (e.g., logs, error events,\n   incidents, or relevant records) you can access for &#96;salesforce&#96;. Identify any\n   concrete error messages that reference source files or components.\n\n2) Using GitHub access, navigate within\n   &#96;AviCoooool/disruptionManagament&#96;\n   under &#96;sas-core&#96; to find the referenced file(s)\n   and fetch their contents. If exact files aren’t referenced, inspect likely modules\n   based on the error context.\n\n3) Diagnose the root cause. Propose a specific fix. Then create a GitHub issue with:\n   - Title: concise summary of the root cause\n   - Body: steps to reproduce (if applicable), impacted area, and proposed fix\n\n4) Post a single summary message to Slack channel &#96;C095S2NQQMV&#96; with the\n   diagnosis, the created issue URL, and any immediate mitigations.\n\nImportant constraints:\n- Use only the tools available.\n- Do not create multiple issues or multiple Slack messages; do it once when ready.\n- If signals aren’t available, focus on code inspection aligned to the error context.', type='text')] role='user'...
 2025-11-28 02:48:09 [[93mWARNING[0m]: RAG query failed: Models.embed_content() got an unexpected keyword argument 'content'
 2025-11-28 02:48:09 [[92mINFO[0m]: Sending request to the LLM
 2025-11-28 02:48:12 [[92mINFO[0m]: LLM request took 3.46 seconds
 2025-11-28 02:48:12 [[92mINFO[0m]: LLM requested to use tool: get_file_contents
-2025-11-28 02:48:12 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'PseudoDarwinist', 'repo': 'disruptionManagament', 'path': 'sas-core/APIM_AuthConnector.cls'}
-2025-11-28 02:48:13 [[92mINFO[0m]: Tool 'get_file_contents' failed with error: Not Found: Resource not found: Not Found. Tool args were: {'owner': 'PseudoDarwinist', 'repo': 'disruptionManagament', 'path': 'sas-core/APIM_AuthConnector.cls'}. Check the arguments and try again fixing the error.
+2025-11-28 02:48:12 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'AviCoooool', 'repo': 'disruptionManagament', 'path': 'sas-core/APIM_AuthConnector.cls'}
+2025-11-28 02:48:13 [[92mINFO[0m]: Tool 'get_file_contents' failed with error: Not Found: Resource not found: Not Found. Tool args were: {'owner': 'AviCoooool', 'repo': 'disruptionManagament', 'path': 'sas-core/APIM_AuthConnector.cls'}. Check the arguments and try again fixing the error.
 2025-11-28 02:48:13 [[92mINFO[0m]: Sending request to the LLM
 2025-11-28 02:48:18 [[92mINFO[0m]: LLM request took 5.36 seconds
 2025-11-28 02:48:18 [[92mINFO[0m]: Sending request to the LLM
@@ -10642,22 +10705,22 @@ docker compose -f /Users/chetansingh/Documents/Hackathon/sre-agent/compose.local
 2025-11-28 02:48:29 [[92mINFO[0m]: Sending request to the LLM
 2025-11-28 02:48:33 [[92mINFO[0m]: LLM request took 3.23 seconds
 2025-11-28 02:48:33 [[92mINFO[0m]: LLM requested to use tool: get_file_contents
-2025-11-28 02:48:33 [[92mINFO[0m]: Calling tool get_file_contents with args: {'repo': 'disruptionManagament', 'owner': 'PseudoDarwinist', 'path': 'sas-core'}
+2025-11-28 02:48:33 [[92mINFO[0m]: Calling tool get_file_contents with args: {'repo': 'disruptionManagament', 'owner': 'AviCoooool', 'path': 'sas-core'}
 2025-11-28 02:48:33 [[92mINFO[0m]: Tool get_file_contents call took 0.83 seconds
 2025-11-28 02:48:33 [[92mINFO[0m]: Sending request to the LLM
 2025-11-28 02:48:35 [[92mINFO[0m]: LLM request took 1.72 seconds
 2025-11-28 02:48:35 [[92mINFO[0m]: LLM requested to use tool: get_file_contents
-2025-11-28 02:48:35 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'PseudoDarwinist', 'repo': 'disruptionManagament', 'path': 'sas-core/main'}
+2025-11-28 02:48:35 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'AviCoooool', 'repo': 'disruptionManagament', 'path': 'sas-core/main'}
 2025-11-28 02:48:35 [[92mINFO[0m]: Tool get_file_contents call took 0.37 seconds
 2025-11-28 02:48:35 [[92mINFO[0m]: Sending request to the LLM
 2025-11-28 02:48:37 [[92mINFO[0m]: LLM request took 1.94 seconds
 2025-11-28 02:48:37 [[92mINFO[0m]: LLM requested to use tool: get_file_contents
-2025-11-28 02:48:37 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'PseudoDarwinist', 'path': 'sas-core/main/default', 'repo': 'disruptionManagament'}
+2025-11-28 02:48:37 [[92mINFO[0m]: Calling tool get_file_contents with args: {'owner': 'AviCoooool', 'path': 'sas-core/main/default', 'repo': 'disruptionManagament'}
 2025-11-28 02:48:38 [[92mINFO[0m]: Tool get_file_contents call took 0.35 seconds
 2025-11-28 02:48:38 [[92mINFO[0m]: Sending request to the LLM
 2025-11-28 02:48:40 [[92mINFO[0m]: LLM request took 2.33 seconds
 2025-11-28 02:48:40 [[92mINFO[0m]: LLM requested to use tool: get_file_contents
-2025-11-28 02:48:40 [[92mINFO[0m]: Calling tool get_file_contents with args: {'repo': 'disruptionManagament', 'owner': 'PseudoDarwinist', 'path': 'sas-core/main/default/classes/APIM_AuthConnector.cls'}
+2025-11-28 02:48:40 [[92mINFO[0m]: Calling tool get_file_contents with args: {'repo': 'disruptionManagament', 'owner': 'AviCoooool', 'path': 'sas-core/main/default/classes/APIM_AuthConnector.cls'}
 2025-11-28 02:48:40 [[92mINFO[0m]: Tool get_file_contents call took 0.40 seconds
 2025-11-28 02:48:40 [[92mINFO[0m]: Sending request to the LLM
 2025-11-28 02:48:47 [[92mINFO[0m]: LLM request took 6.68 seconds
@@ -10669,11 +10732,11 @@ docker compose -f /Users/chetansingh/Documents/Hackathon/sre-agent/compose.local
 2025-11-28 02:48:59 [[92mINFO[0m]: Query processing completed
 2025-11-28 02:48:59 [[92mINFO[0m]: Token usage - Input: 82130, Output: 203, Cache Creation: 0, Cache Read: 42281, Total: 82333
 2025-11-28 02:48:59 [[92mINFO[0m]: Query processed successfully
-2025-11-28 02:48:59 [[92mINFO[0m]: Diagnosis result for salesforce: [Calling tool get_file_contents with args {'owner': 'PseudoDarwinist', 'repo': 'disruptionManagament', 'path': 'sas-core/APIM_AuthConnector.cls'}]
-[Calling tool get_file_contents with args {'repo': 'disruptionManagament', 'owner': 'PseudoDarwinist', 'path': 'sas-core'}]
-[Calling tool get_file_contents with args {'owner': 'PseudoDarwinist', 'repo': 'disruptionManagament', 'path': 'sas-core/main'}]
-[Calling tool get_file_contents with args {'owner': 'PseudoDarwinist', 'path': 'sas-core/main/default', 'repo': 'disruptionManagament'}]
-[Calling tool get_file_contents with args {'repo': 'disruptionManagament', 'owner': 'PseudoDarwinist', 'path': 'sas-core/main/default/classes/APIM_AuthConnector.cls'}]
+2025-11-28 02:48:59 [[92mINFO[0m]: Diagnosis result for salesforce: [Calling tool get_file_contents with args {'owner': 'AviCoooool', 'repo': 'disruptionManagament', 'path': 'sas-core/APIM_AuthConnector.cls'}]
+[Calling tool get_file_contents with args {'repo': 'disruptionManagament', 'owner': 'AviCoooool', 'path': 'sas-core'}]
+[Calling tool get_file_contents with args {'owner': 'AviCoooool', 'repo': 'disruptionManagament', 'path': 'sas-core/main'}]
+[Calling tool get_file_contents with args {'owner': 'AviCoooool', 'path': 'sas-core/main/default', 'repo': 'disruptionManagament'}]
+[Calling tool get_file_contents with args {'repo': 'disruptionManagament', 'owner': 'AviCoooool', 'path': 'sas-core/main/default/classes/APIM_AuthConnector.cls'}]
 2025-11-28 02:48:59 [[93mWARNING[0m]: Failed to upsert RAG summary: name 'start_time' is not defined
 
 ```
@@ -10760,13 +10823,13 @@ sleep 60 && docker compose -f /Users/chetansingh/Documents/Hackathon/sre-agent/c
 2025-11-28 02:51:07 [[92mINFO[0m]: Connected to http://slack:3001/sse with tools: ['slack_list_channels', 'slack_post_message', 'slack_reply_to_thread', 'slack_add_reaction', 'slack_get_channel_history', 'slack_get_thread_replies', 'slack_get_users', 'slack_get_user_profile']
 2025-11-28 02:51:08 [[92mINFO[0m]: Connected to http://github:3001/sse with tools: ['create_or_update_file', 'search_repositories', 'create_repository', 'get_file_contents', 'push_files', 'create_issue', 'create_pull_request', 'fork_repository', 'create_branch', 'list_commits', 'list_issues', 'update_issue', 'add_issue_comment', 'search_code', 'search_issues', 'search_users', 'get_issue', 'get_pull_request', 'list_pull_requests', 'create_pull_request_review', 'merge_pull_request', 'get_pull_request_files', 'get_pull_request_status', 'update_pull_request_branch', 'get_pull_request_comments', 'get_pull_request_reviews']
 2025-11-28 02:51:12 [[92mINFO[0m]: LLM requested to use tool: create_issue
-2025-11-28 02:51:12 [[92mINFO[0m]: Calling tool create_issue with args: {'owner': 'PseudoDarwinist', 'title': 'Test Issue', 'repo': 'disruptionManagament'}
+2025-11-28 02:51:12 [[92mINFO[0m]: Calling tool create_issue with args: {'owner': 'AviCoooool', 'title': 'Test Issue', 'repo': 'disruptionManagament'}
 2025-11-28 02:51:13 [[92mINFO[0m]: Tool 'create_issue' failed with error: Failed to create issue: Resource not accessible by personal access token
 2025-11-28 02:51:17 [[92mINFO[0m]: LLM requested to use tool: slack_post_message
-2025-11-28 02:51:17 [[92mINFO[0m]: Calling tool slack_post_message with args: {'text': "Test Alert - Test was NOT successful. I attempted to create a GitHub issue titled 'Test Issue' in PseudoDarwinist/disruptionManagament but encountered a 'Resource not accessible by personal access token' error, preventing issue creation. There is no issue URL to provide.", 'slack_channel_id': 'C095S2NQQMV'}
+2025-11-28 02:51:17 [[92mINFO[0m]: Calling tool slack_post_message with args: {'text': "Test Alert - Test was NOT successful. I attempted to create a GitHub issue titled 'Test Issue' in AviCoooool/disruptionManagament but encountered a 'Resource not accessible by personal access token' error, preventing issue creation. There is no issue URL to provide.", 'slack_channel_id': 'C095S2NQQMV'}
 2025-11-28 02:51:18 [[92mINFO[0m]: Tool slack_post_message call took 0.82 seconds
-2025-11-28 02:51:22 [[92mINFO[0m]: Diagnosis result for salesforce: [Calling tool create_issue with args {'owner': 'PseudoDarwinist', 'title': 'Test Issue', 'repo': 'disruptionManagament'}]
-[Calling tool slack_post_message with args {'text': "Test Alert - Test was NOT successful. I attempted to create a GitHub issue titled 'Test Issue' in PseudoDarwinist/disruptionManagament but encountered a 'Resource not accessible by personal access token' error, preventing issue creation. There is no issue URL to provide.", 'slack_channel_id': 'C095S2NQQMV'}]
+2025-11-28 02:51:22 [[92mINFO[0m]: Diagnosis result for salesforce: [Calling tool create_issue with args {'owner': 'AviCoooool', 'title': 'Test Issue', 'repo': 'disruptionManagament'}]
+[Calling tool slack_post_message with args {'text': "Test Alert - Test was NOT successful. I attempted to create a GitHub issue titled 'Test Issue' in AviCoooool/disruptionManagament but encountered a 'Resource not accessible by personal access token' error, preventing issue creation. There is no issue URL to provide.", 'slack_channel_id': 'C095S2NQQMV'}]
 
 ```
 </details>
@@ -10920,11 +10983,11 @@ ok chuck that for now. How do i connect this SRE agent to my actual app running 
 
 _**Agent (model claude-4.5-opus-high-thinking, mode Plan)**_
 
-Your SRE agent is **already connected** to your GitHub repo (`PseudoDarwinist/disruptionManagament`). The connection is configured via these environment variables in your `.env`:
+Your SRE agent is **already connected** to your GitHub repo (`AviCoooool/disruptionManagament`). The connection is configured via these environment variables in your `.env`:
 
 ```
 GITHUB_PERSONAL_ACCESS_TOKEN=<your token>
-GITHUB_ORGANISATION=PseudoDarwinist
+GITHUB_ORGANISATION=AviCoooool
 GITHUB_REPO_NAME=disruptionManagament
 PROJECT_ROOT=sas-core
 ```
@@ -10967,7 +11030,7 @@ Promtail → Loki → Grafana
 Orchestrator /alerts
     │
     ↓ (agent investigates)
-GitHub MCP Server ←→ Your Repo (PseudoDarwinist/disruptionManagament)
+GitHub MCP Server ←→ Your Repo (AviCoooool/disruptionManagament)
     │
     ↓ (creates issue + posts summary)
 Slack Channel

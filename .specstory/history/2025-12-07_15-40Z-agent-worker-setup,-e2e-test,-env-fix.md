@@ -3430,11 +3430,11 @@ cd /Users/chetansingh/Documents/Hackathon/sre-agent && git push origin main
 
 remote: 
 
-To https://github.com/PseudoDarwinist/elAgente.git
+To https://github.com/AviCoooool/elAgente.git
 
  ! [remote rejected] main -> main (push declined due to repository rule violations)
 
-error: failed to push some refs to 'https://github.com/PseudoDarwinist/elAgente.git'
+error: failed to push some refs to 'https://github.com/AviCoooool/elAgente.git'
 
 cd /Users/chetansingh/Documents/Hackathon/sre-agent && cat <<'EOF' > .env
 
@@ -3592,11 +3592,11 @@ cd /Users/chetansingh/Documents/Hackathon/sre-agent && git push --force-with-lea
 
 remote: 
 
-To https://github.com/PseudoDarwinist/elAgente.git
+To https://github.com/AviCoooool/elAgente.git
 
  ! [remote rejected] main -> main (push declined due to repository rule violations)
 
-error: failed to push some refs to 'https://github.com/PseudoDarwinist/elAgente.git'
+error: failed to push some refs to 'https://github.com/AviCoooool/elAgente.git'
 
 cd /Users/chetansingh/Documents/Hackathon/sre-agent && git log --oneline origin/main..main | head -n 20
 
@@ -4580,8 +4580,10 @@ cd /Users/chetansingh/Documents/Hackathon/sre-agent && /Users/chetansingh/Librar
 ```
 NOTICE: Removing 'origin' remote; see 'Why is my origin removed?'
         in the manual if you want to push back there.
-        (was https://github.com/PseudoDarwinist/elAgente.git)
-Parsed 1 commitsParsed 135 commitsHEAD is now at 67393fe Stop tracking .env
+        (was https://github.com/AviCoooool/elAgente.git)
+
+Parsed 1 commits
+Parsed 135 commitsHEAD is now at 67393fe Stop tracking .env
 
 New history written in 0.20 seconds; now repacking/cleaning...
 Repacking your repo and cleaning out old unneeded objects
@@ -4602,10 +4604,10 @@ I'm adding the origin remote back to the repo before applying the stash to ensur
 ---
 
 <tool-use data-tool-type="shell" data-tool-name="run_terminal_cmd">
-<details><summary>Tool use: **run_terminal_cmd** • Run command: cd /Users/chetansingh/Documents/Hackathon/sre-agent && git remote add origin https://github.com/PseudoDarwinist/elAgente.git</summary>
+<details><summary>Tool use: **run_terminal_cmd** • Run command: cd /Users/chetansingh/Documents/Hackathon/sre-agent && git remote add origin https://github.com/AviCoooool/elAgente.git</summary>
 
 ```bash
-cd /Users/chetansingh/Documents/Hackathon/sre-agent && git remote add origin https://github.com/PseudoDarwinist/elAgente.git
+cd /Users/chetansingh/Documents/Hackathon/sre-agent && git remote add origin https://github.com/AviCoooool/elAgente.git
 ```
 </details>
 </tool-use>
@@ -4756,10 +4758,10 @@ cd /Users/chetansingh/Documents/Hackathon/sre-agent && git push -u origin cleanu
 git: 'credential-manager-core' is not a git command. See 'git --help'.
 remote: 
 remote: Create a pull request for 'cleanup/remove-secrets' on GitHub by visiting:        
-remote:      https://github.com/PseudoDarwinist/elAgente/pull/new/cleanup/remove-secrets        
+remote:      https://github.com/AviCoooool/elAgente/pull/new/cleanup/remove-secrets        
 remote: 
 branch 'cleanup/remove-secrets' set up to track 'origin/cleanup/remove-secrets'.
-To https://github.com/PseudoDarwinist/elAgente.git
+To https://github.com/AviCoooool/elAgente.git
  * [new branch]      cleanup/remove-secrets -&gt; cleanup/remove-secrets
 
 ```
@@ -4890,7 +4892,7 @@ cd /Users/chetansingh/Documents/Hackathon/sre-agent && git push --force-with-lea
 
 ```
 git: 'credential-manager-core' is not a git command. See 'git --help'.
-To https://github.com/PseudoDarwinist/elAgente.git
+To https://github.com/AviCoooool/elAgente.git
  + 33589e8...753420c cleanup/remove-secrets -&gt; main (forced update)
 
 ```

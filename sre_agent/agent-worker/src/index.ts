@@ -23,7 +23,7 @@ const TOPOLOGY_MCP_URL = process.env.TOPOLOGY_MCP_URL || 'http://topology-mcp:30
 const PROMETHEUS_MCP_URL = process.env.PROMETHEUS_MCP_URL || 'http://prometheus-mcp:3001/sse';
 
 // GitHub repo configuration for issue creation
-const GITHUB_OWNER = process.env.GITHUB_ORGANISATION || 'PseudoDarwinist';
+const GITHUB_OWNER = process.env.GITHUB_ORGANISATION || 'AviCoooool';
 const GITHUB_REPO = process.env.GITHUB_REPO_NAME || 'elAgente';
 
 interface DiagnoseRequest {

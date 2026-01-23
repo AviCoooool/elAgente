@@ -608,7 +608,7 @@ Posted to Slack → GitHub issue created → COMPLETE
 **Changes to `agent-worker/src/index.ts`**:
 ```typescript
 // Added env vars
-const GITHUB_OWNER = process.env.GITHUB_ORGANISATION || 'PseudoDarwinist';
+const GITHUB_OWNER = process.env.GITHUB_ORGANISATION || 'AviCoooool';
 const GITHUB_REPO = process.env.GITHUB_REPO_NAME || 'elAgente';
 
 // Updated prompt STEP 5:
@@ -617,7 +617,7 @@ const GITHUB_REPO = process.env.GITHUB_REPO_NAME || 'elAgente';
 // - repo: "${GITHUB_REPO}"
 ```
 
-**Verification**: Successfully created [Issue #2](https://github.com/PseudoDarwinist/elAgente/issues/2) on user's repo!
+**Verification**: Successfully created [Issue #2](https://github.com/AviCoooool/elAgente/issues/2) on user's repo!
 
 ---
 
@@ -649,7 +649,7 @@ Successfully tested the complete flow:
 6. **Claude analyzes real logs** → Identified 21 GatewayTimeout errors
 7. **RCA generated** with 95% confidence
 8. **Posted to Slack** (Channel C095S2NQQMV)
-9. **GitHub Issue #2 created** on PseudoDarwinist/elAgente
+9. **GitHub Issue #2 created** on AviCoooool/elAgente
 10. **Dashboard shows complete flow** with Chain of Thought
 
 **Proof of Real AI Analysis** (not hardcoded):
@@ -672,7 +672,7 @@ cd sre_agent/agent-worker
 LOKI_MCP_URL=http://localhost:3103/sse \
 SLACK_MCP_URL=http://localhost:3101/sse \
 GITHUB_MCP_URL=http://localhost:3102/sse \
-GITHUB_ORGANISATION=PseudoDarwinist \
+GITHUB_ORGANISATION=AviCoooool \
 GITHUB_REPO_NAME=elAgente \
 PORT=3005 npx tsx src/index.ts
 

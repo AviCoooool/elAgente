@@ -124,7 +124,7 @@ ls ~/.claude/
 ### Step 1: Clone and Navigate
 
 ```bash
-git clone https://github.com/PseudoDarwinist/elAgente.git
+git clone https://github.com/AviCoooool/elAgente.git
 cd elAgente
 ```
 

@@ -298,7 +298,7 @@ TOPOLOGY_MCP_URL=http://localhost:3104/sse \
 PROMETHEUS_MCP_URL=http://localhost:3105/sse \
 SLACK_MCP_URL=http://localhost:3101/sse \
 GITHUB_MCP_URL=http://localhost:3102/sse \
-GITHUB_ORGANISATION=PseudoDarwinist \
+GITHUB_ORGANISATION=AviCoooool \
 GITHUB_REPO_NAME=elAgente \
 PORT=3005 \
 npx tsx src/index.ts
